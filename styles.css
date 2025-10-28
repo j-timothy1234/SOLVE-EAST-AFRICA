@@ -1,0 +1,326 @@
+:root {
+    --east-africa-green: #006600;
+    --east-africa-yellow: #FFD700;
+    --east-africa-blue: #0066CC;
+    --east-africa-red: #CC0000;
+    --east-africa-black: #000000;
+    --primary: #006600;
+    --secondary: #FFD700;
+    --accent: #0066CC;
+}
+
+/* Custom East Africa Color Scheme */
+body {
+    font-family: 'Times New Roman', Times, serif;
+    line-height: 1.6;
+    color: #333;
+}
+
+/* Navigation */
+.navbar {
+    background: linear-gradient(135deg, var(--east-africa-green), var(--east-africa-black));
+    box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+}
+
+.navbar-brand {
+    font-weight: 700;
+    font-size: 1.5rem;
+}
+
+/* Header Section */
+.header-section {
+    background: linear-gradient(135deg, var(--east-africa-green), var(--east-africa-blue), var(--east-africa-black));
+    color: white;
+    position: relative;
+    overflow: hidden;
+    margin-top: 76px;
+}
+
+.header-section::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: rgba(0, 0, 0, 0.4);
+    z-index: 1;
+}
+
+.header-section .container {
+    position: relative;
+    z-index: 2;
+}
+
+/* Statistics Section */
+.stats-section {
+    background: linear-gradient(135deg, #f8f9fa, #e9ecef);
+}
+
+.stat-card {
+    padding: 20px;
+    border-radius: 10px;
+    background: white;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+    transition: transform 0.3s ease;
+}
+
+.stat-card:hover {
+    transform: translateY(-5px);
+}
+
+.stat-number {
+    color: var(--east-africa-green);
+    font-size: 2.5rem;
+    font-weight: 700;
+    margin-bottom: 0.5rem;
+}
+
+.stat-label {
+    color: #666;
+    font-weight: 600;
+}
+
+/* Section Titles */
+.section-title {
+    color: var(--east-africa-green);
+    font-weight: 700;
+    position: relative;
+    padding-bottom: 15px;
+}
+
+.section-title::after {
+    content: '';
+    position: absolute;
+    bottom: 0;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 80px;
+    height: 4px;
+    background: var(--east-africa-yellow);
+}
+
+.section-subtitle {
+    color: #666;
+    font-size: 1.1rem;
+}
+
+/* Filters */
+.filters {
+    margin-bottom: 2rem;
+}
+
+.filter-btn {
+    padding: 10px 20px;
+    margin: 0 5px;
+    border: 2px solid var(--east-africa-green);
+    background: white;
+    color: var(--east-africa-green);
+    border-radius: 25px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    font-weight: 600;
+}
+
+.filter-btn.active, .filter-btn:hover {
+    background: var(--east-africa-green);
+    color: white;
+}
+
+/* Solution Cards */
+.solution-card {
+    margin-bottom: 2rem;
+    transition: transform 0.3s ease;
+}
+
+.solution-card:hover {
+    transform: translateY(-5px);
+}
+
+.solution-card .card {
+    border: none;
+    border-radius: 15px;
+    overflow: hidden;
+}
+
+.solution-card .card-header {
+    background: linear-gradient(135deg, var(--east-africa-yellow), var(--east-africa-green));
+    color: white;
+    border-bottom: none;
+    padding: 1.5rem;
+}
+
+.solution-number {
+    background: white;
+    color: var(--east-africa-green);
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: bold;
+    font-size: 1.2rem;
+}
+
+/* Problem and Solution Sections */
+.problem-section {
+    background: #ffeaa7;
+    border-left: 4px solid #fdcb6e;
+    padding: 20px;
+    border-radius: 8px;
+    margin: 15px 0;
+}
+
+.solution-section {
+    background: #d1ecf1;
+    border-left: 4px solid var(--east-africa-blue);
+    padding: 20px;
+    border-radius: 8px;
+    margin: 15px 0;
+}
+
+.business-section {
+    background: #d4edda;
+    border-left: 4px solid var(--east-africa-green);
+    padding: 20px;
+    border-radius: 8px;
+    margin: 15px 0;
+}
+
+/* Tables */
+.table th {
+    background-color: var(--east-africa-green);
+    color: white;
+    border-color: var(--east-africa-green);
+}
+
+.table-hover tbody tr:hover {
+    background-color: rgba(0, 102, 0, 0.1);
+}
+
+/* Buttons */
+.btn-warning {
+    background-color: var(--east-africa-yellow);
+    border-color: var(--east-africa-yellow);
+    color: var(--east-africa-black);
+    font-weight: 600;
+}
+
+.btn-warning:hover {
+    background-color: #e6c200;
+    border-color: #e6c200;
+    color: var(--east-africa-black);
+}
+
+.btn-outline-light {
+    border-color: white;
+    color: white;
+}
+
+.btn-outline-light:hover {
+    background-color: white;
+    color: var(--east-africa-green);
+}
+
+/* Renewable Energy Section */
+.renewable-section {
+    background: linear-gradient(135deg, var(--east-africa-black), var(--east-africa-green));
+}
+
+/* Investment Section */
+.investment-section {
+    background: linear-gradient(135deg, #f8f9fa, #e9ecef);
+}
+
+/* Contact Section */
+.contact-section {
+    background: linear-gradient(135deg, var(--east-africa-blue), var(--east-africa-green));
+    color: white;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+    .header-section h1 {
+        font-size: 2rem;
+    }
+    
+    .solution-card {
+        margin-bottom: 1.5rem;
+    }
+    
+    .btn-lg {
+        padding: 0.75rem 1.5rem;
+        font-size: 1rem;
+    }
+    
+    .filters {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 10px;
+        justify-content: center;
+    }
+    
+    .filter-btn {
+        margin: 5px;
+        flex: 1;
+        min-width: 120px;
+        text-align: center;
+    }
+}
+
+@media (max-width: 576px) {
+    .header-section {
+        padding: 4rem 0;
+    }
+    
+    .header-section h1 {
+        font-size: 1.75rem;
+    }
+    
+    .section-title {
+        font-size: 1.5rem;
+    }
+    
+    .stat-number {
+        font-size: 2rem;
+    }
+}
+
+/* Animation for cards */
+@keyframes fadeInUp {
+    from {
+        opacity: 0;
+        transform: translateY(30px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.solution-card {
+    animation: fadeInUp 0.6s ease-out;
+}
+
+/* Print Styles */
+@media print {
+    .btn, .navbar, .filters {
+        display: none !important;
+    }
+    
+    .solution-card {
+        break-inside: avoid;
+        margin-bottom: 2rem;
+    }
+    
+    body {
+        font-size: 12pt;
+        line-height: 1.4;
+    }
+    
+    .header-section {
+        background: #006600 !important;
+        color: black !important;
+    }
+}
